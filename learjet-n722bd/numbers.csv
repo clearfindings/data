@@ -1,0 +1,12 @@
+in_video,number,value,kind,how_obtained,source
+"Five numbers, 1","Altitude from leveling off to the climb (12:41:15-12:47:50 ET)","125 ft spread (34,950-35,075 ft pressure altitude); GPS altitude 150 ft spread",calculated,"min/max over 58 points",adsb_points.csv
+"Five numbers, 2","Climb starts","between 12:47:50 and 12:47:56 ET",calculated,"last point with negative vertical rate, first with positive",adsb_points.csv
+"Five numbers, 3","The top","35,450 ft pressure altitude, between 12:48:14 and 12:48:15 ET",calculated,"last climbing point 12:48:14.4, first descending 12:48:14.95",adsb_points.csv
+"Five numbers, 4","From the top to the last point","78 s",calculated,"77.8 s between points",adsb_points.csv
+"Five numbers, 5","Cloud above the jet after about 12:39 ET","about 12,000 ft",estimate,"GOES-19 band 13 brightness temperature matched to the Miami (MFL) 12Z balloon sounding, parallax-corrected, median of 3x3 pixels, 5-minute scans",cloud_tops_estimate.csv
+"Could it hide?","Vertical speed needed to hide 700 ft","4,268 ft/min in the longest gap (19.7 s); about 13,900 in the 6.0 s gap before the first climbing point",calculated,"1,400 ft / gap",adsb_points.csv
+"It gets rougher","Average size of the vertical rate","about 100 (12:41-12:46), 200+ (12:46), about 360 (12:47) ft/min",calculated,"mean |vertical rate|: 123/250/375 unweighted, 77/215/381 weighted by time; the video rounds between the two",adsb_points.csv
+"Twenty seconds","Vertical load factor after the top","about 0.8, 0.6, 0.4, 0.3 g",rough estimate,"slope of the vertical rate over 5-6 s windows, 1 + slope/32.17",adsb_points.csv
+"Twenty seconds","Fastest ground speed","507 kt at 12:48:48 ET",as broadcast,"ground speed, not airspeed",adsb_points.csv
+"When the data stops vouching","8,750 ft","20 points, 12:49:23-12:49:32 ET",as broadcast,"pressure altitude field stopped changing while GPS altitude went from 9,475 to 325 ft",adsb_points.csv
+"When the data stops vouching","Integrity codes to zero","NIC between 12:49:23.7 and 12:49:25.6; NICbaro between 12:49:25.6 and 12:49:27.5 ET",as broadcast,"codes recorded about every 2 s",adsb_points.csv

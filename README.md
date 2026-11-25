@@ -1,0 +1,18 @@
+# Clear Findings — open data
+
+Numbers, raw points and methods behind the videos of [Clear Findings](https://www.youtube.com/@clearfindings): we run the numbers on air accidents and check them against the official investigation.
+
+Each folder is one case: the numbers in the video and how each was obtained, the points they come from, a script that recomputes them, the limits, and our corrections.
+
+| Case | Video | Folder |
+| --- | --- | --- |
+| Learjet 60 N722BD, Florida, 1 Nov 2026 (NTSB ERA27MA026) | https://youtu.be/_Ny4QhMspkM | [learjet-n722bd](learjet-n722bd) |
+
+**Found a mistake?** Open an issue or comment under the video. We publish corrections here and say them in the next video.
+
+## Licenses
+- ADS-B points: from adsb.lol, [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The CSV files derived from them are under the same license.
+- Satellite-derived estimates: from NOAA GOES-19 data (public domain); our estimates are CC BY 4.0.
+- Scripts: MIT. Texts and tables of numbers: CC BY 4.0, "Clear Findings".
+
+We name no one, and we do not state causes that the official investigation has not determined.
