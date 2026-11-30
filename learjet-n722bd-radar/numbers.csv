@@ -1,0 +1,10 @@
+in_video,number,value,kind,how_obtained,file
+"0:00, 3:08","Echo at the jet's own height, 12:41:30-12:47:45 EST",12-18 dBZ (median 14),calculated,"MRMS 3D level nearest GPS height, every 5 s",n722bd_echo_series.csv
+3:08,"Echo top (18 dBZ) below the jet, same window","median 9,063 ft; closest 836 ft",calculated,GPS altitude minus MRMS EchoTop_18 under the jet,n722bd_echo_series.csv
+3:08,Cloud tops above the jet,"11,400-12,400 ft (tops about 49,000 ft)",estimated,GOES-19 cloud-top estimate (see learjet-n722bd/cloud_tops_estimate.csv),n722bd_echo_series.csv
+4:13,Strongest column under the jet,51 dBZ at 12:48:00 EST (composite),calculated,"MRMS composite at the jet's position, nearest picture",n722bd_echo_series.csv
+4:13,Echo top vs jet,"27,887 ft vs 36,973 (12:47:45); 36,818 vs 37,007 (12:48:00); 41,713 vs 37,324 (12:48:15)",calculated,EchoTop_18 under the jet; jet GPS altitude,n722bd_echo_series.csv
+4:13,"Echo at the jet's height, last seconds",14 -> 27 dBZ,calculated,as above,n722bd_echo_series.csv
+1:13,Aircraft in the box 17:25-17:55 UTC,"341; 117 above 25,000 ft GPS",counted,any point inside the box and window,traffic_columns.csv
+6:04,"Above 25,000 ft, passed within 1 km of a >=45 dBZ column",4 of 117 (N722BD one of them),calculated,"MRMS composite, nearest picture <= 2.5 min, every 5 s",traffic_columns.csv
+6:04,"Strongest echo at own height, any aircraft",32 dBZ; none >= 35; N722BD 27,calculated,"MRMS 3D level nearest GPS height (8-13 km), 115 aircraft checked",traffic_own_height.csv
