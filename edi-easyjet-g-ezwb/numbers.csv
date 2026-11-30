@@ -1,0 +1,10 @@
+in_video,number,value,kind,how_obtained,file
+The first approach,"Lowest pressure altitude over runway 24, approach 1",400 ft (11:26:42-11:26:46 UTC); 425 ft or less from 426 to 969 m past the runway end,measured,ADS-B barometric altitude (standard 1013 hPa setting),adsb_points.csv
+The first approach,Pressure altitude of an airplane on this runway that day,about 430 ft,estimated,runway 24 end elevation ~100 ft (OurAirports) + (1013.25 - 1002 hPa) x ~27 ft/hPa; METAR EGPH Q1002,-
+The first approach,"GPS height, approach 1 lowest vs on the ground after landing",275 ft vs 300 ft,measured,ADS-B geometric altitude (above the WGS84 ellipsoid),adsb_points.csv
+The first approach,"Ground speed over the runway, approach 1","132.7, 132.2, 132.6, 138.6 kt; max 165.1 kt at 11:27:03",measured,ADS-B ground speed,adsb_points.csv
+Did it touch?,"Signals over the runway, approach 1","4 positions in 8 s (gaps 3.7 s and 4.0 s, 11:26:42-11:26:50)",counted,"positions 0-1,500 m past the runway end",adsb_points.csv
+Did it touch?,"Ground speed, approach 2, same stretch",132.7 (12:00:52) -> 125.7 (12:00:55) -> 105.0 (12:01:00) -> 99.6 (12:01:02) kt; up to ~5 kt/s,measured,ADS-B ground speed,adsb_points.csv
+Thirty-four minutes,Between the approaches,"11:27-12:00 UTC over the Firth of Forth, 2,975-4,400 ft (11:30-11:55)",measured,ADS-B,adsb_points.csv
+Thirty-four minutes,Transponder code,4215 throughout; no 7700,measured,ADS-B squawk and emergency fields,adsb_points.csv
+The landing,On-ground flag and stop,on ground 12:01:02 UTC at ~1052 m; stopped 12:01:22 at ~1421 m; ~1132 m of runway ahead,measured,"ADS-B; runway length 2,553 m from OurAirports coordinates",adsb_points.csv
