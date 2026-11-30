@@ -1,6 +1,6 @@
 # easyJet 51 (Airbus A320 G-EZWB), Edinburgh, 30 November 2026 — two approaches to runway 24
 
-Numbers behind the Clear Findings video on this flight. **No cause has been determined**, and nothing here says why the crew went around or whether a wheel was lost.
+Numbers behind the Clear Findings video "The easyJet That Shut Edinburgh Airport: What Its Flight Data Shows" — https://youtu.be/6MUtQJjq7qQ **No cause has been determined**, and nothing here says why the crew went around or whether a wheel was lost.
 
 | File | What it is |
 | --- | --- |
