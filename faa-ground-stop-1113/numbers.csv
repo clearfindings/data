@@ -1,0 +1,6 @@
+in_video,number,value,kind,file
+The sky that afternoon,"Climb-outs per 5 min, Thursday 3:30-4:00 p.m. ET",about 190 (176-229),counted,per_5min.csv
+The sky that afternoon,"Climb-outs per 5 min, Friday 3:30 / 3:35 / 3:40 / 3:45 p.m. ET",187 / 156 / 29 / 16 (Thursday: 200 / 195 / 190 / 196),counted,per_5min.csv
+The sky that afternoon,"Aircraft above 10,000 ft over the lower 48, Friday 3:54 p.m. ET -> 6:59 p.m. ET","2,964 -> 279 (Thursday 6:59 p.m.: 3,144)",counted,above_10000ft_per_minute.csv
+Before the order,"Lift-offs at any height per 5 min, Friday 3:30 / 3:35 / 3:40 p.m. ET",158 / 125 / 53; afterwards about 40-70,counted,per_5min.csv
+Before the order,"Start of the fall vs the reported order time (3:54 p.m. ET, news reports 13 Nov)","3:35-3:40 p.m. ET, 14-19 min earlier",our reading,per_5min.csv
