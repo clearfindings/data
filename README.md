@@ -10,7 +10,7 @@ Each folder is one case: the numbers in the video and how each was obtained, the
 | FedEx 910, MD-11F, runway 26R overrun, Miami, 25 Nov 2026 (FAA investigating) | https://youtu.be/0ymhdrTzCZ4 | [fedex-910-mia](fedex-910-mia) |
 | Learjet 60 N722BD: what the weather radar saw at the jet's height, and every other aircraft in the sky in those thirty minutes (NTSB ERA27MA026) | https://youtu.be/ACrVKcjqVZM | [learjet-n722bd-radar](learjet-n722bd-radar) |
 | easyJet 51, Airbus A320 G-EZWB: two approaches to runway 24, Edinburgh, 30 Nov 2026 (no cause determined) | https://youtu.be/6MUtQJjq7qQ | [edi-easyjet-g-ezwb](edi-easyjet-g-ezwb) |
-| FAA nationwide ground stop, 13 Nov 2026: departures and aircraft aloft over the contiguous US, against the FAA's account of the cause (preliminary, 1 Dec 2026) | video: 1 Dec 2026 | [faa-ground-stop-1113](faa-ground-stop-1113) |
+| FAA nationwide ground stop, 13 Nov 2026: departures and aircraft aloft over the contiguous US, against the FAA's account of the cause (preliminary, 1 Dec 2026) | https://youtu.be/HyJsaxMUVFw | [faa-ground-stop-1113](faa-ground-stop-1113) |
 
 **Found a mistake?** Open an issue or comment under the video. We publish corrections here and say them in the next video.
 
