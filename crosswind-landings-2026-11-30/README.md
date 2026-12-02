@@ -1,6 +1,6 @@
 # Why Planes Land Sideways — every landing at Heathrow and Bristol, 30 November 2026
 
-Numbers behind the Clear Findings video "Why Planes Land Sideways — We Measured Every Landing in a Storm" — https://youtu.be/I3a-RWjs46M. Check us.
+Numbers behind the Clear Findings video "Why Planes Land Sideways — We Measured 671 Landings in a Storm" — https://youtu.be/I3a-RWjs46M. Check us.
 
 | File | What it is |
 | --- | --- |
