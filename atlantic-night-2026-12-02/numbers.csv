@@ -1,0 +1,14 @@
+in_video,number,value,kind,how_obtained,file
+Crossings,Crossings on 2 Dec 2026 (UTC) seen on both coasts,"1011 (526 eastbound, 485 westbound)",counted,"point ≥ 25,000 ft west of 50°W (40–63°N) → point east of 15°W (45–63°N) within 1.5–7 h, or the reverse",crossings.csv
+Night wave,Eastbound crossing 30°W 01:00–08:00 UTC,355 of 526 (67 %),counted,30°W time interpolated by longitude,crossings.csv
+Day wave,Westbound crossing 30°W 11:30–19:00 UTC,368 of 485 (76 %),counted,same,crossings.csv
+Night wave,Busiest eastbound hour at 30°W,"06:00–07:00 UTC, 78",counted,,hours.csv
+Night wave,Peak eastbound over the ocean,208 at 06:13 UTC (westbound at that minute: 18),estimated,between the last point at one coast and the first at the other,over_ocean_per_minute.csv
+Day wave,Peak westbound over the ocean,277 at 15:20 UTC (eastbound: 28),estimated,same,over_ocean_per_minute.csv
+Between the waves,Lull,95 at 10:30 UTC on 2 Dec; 60 at 23:44 UTC on 1 Dec,estimated,same; the evening of 2 Dec is not used (no 3 Dec data),-
+The night wave,Eastbound from the US taking off 17:00–23:00 New York time,292 of 427 (68 %),counted,"take-off = last point below 3,000 ft within 10 h before the crossing; inside a rough CONUS outline",crossings.csv
+The night wave,Eastbound landing in Europe 05:00–11:00 UK time,303 of 467 (65 %),counted,"landing = first point below 3,000 ft within 7 h after; Europe = east of 11°W, 35–72°N",crossings.csv
+The tracks,Latitude at 30°W,"eastbound mostly 48–52°N (340 of 526, median 50.8°); westbound 50–56°N (415 of 485, median 53.3°)",estimated,linear between the coasts,crossings.csv
+The wind,"Ground speed over the ocean, median","eastbound 521 kt, westbound 438 kt",measured,"ADS-B ground speed, ≥ 25,000 ft, over the box",crossings.csv
+The wind,Wind over the ocean (aircraft with Mode S EHS),"83 % from the west (225–315°); westerly median 62 kt, 10 % above 96 kt",derived,readsb wd/ws from EHS airspeed and heading; uneven coverage,-
+The wind,Time in the air,JFK→LHR 6 h 02 (38) vs LHR→JFK 7 h 24 (10); ATL→LHR 7 h 15 vs 8 h 52; DFW–LHR +88 min westbound,measured,"take-off to landing as above, 1–2 Dec; airports from OurAirports",-
