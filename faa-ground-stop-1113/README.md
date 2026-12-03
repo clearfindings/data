@@ -1,6 +1,6 @@
 # FAA nationwide ground stop, 13 November 2026 — what the open flight data shows
 
-Numbers behind the Clear Findings video on the cause of the ground stop (FAA's account at the House aviation subcommittee, 1 Dec 2026). Nothing here says who was at fault.
+Numbers behind the Clear Findings video on the cause of the ground stop — https://youtu.be/NNRNXjSRpGo (FAA's account at the House aviation subcommittee, 1 Dec 2026; the Transportation Secretary's and a senator's timeline at the Senate aviation subcommittee, 2 Dec 2026). Nothing here says who was at fault. The timeline marks in the video (2:40, 3:53) are as stated at the Senate hearing, time zone not given; they are not in these files, which hold only our counts.
 
 | File | What it is |
 | --- | --- |
