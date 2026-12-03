@@ -1,6 +1,6 @@
 # Beechcraft 55 Baron, near Scurry, Kaufman County, Texas, 2 December 2026 — the last 23 seconds of ADS-B data
 
-Numbers behind the Clear Findings video "Plane Crash Into a Texas Home: What the Flight Data Shows". **The NTSB is investigating and has not stated a cause**; nothing here says why the airplane slowed or why it came down.
+Numbers behind the Clear Findings video "Plane Crash Into a Texas Home: What the Flight Data Shows" — https://youtu.be/Rx-sXcXnFv8. **The NTSB is investigating and has not stated a cause**; nothing here says why the airplane slowed or why it came down.
 
 | File | What it is |
 | --- | --- |

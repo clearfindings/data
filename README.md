@@ -12,7 +12,7 @@ Each folder is one case: the numbers in the video and how each was obtained, the
 | easyJet 51, Airbus A320 G-EZWB: two approaches to runway 24, Edinburgh, 30 Nov 2026 (no cause determined) | https://youtu.be/6MUtQJjq7qQ | [edi-easyjet-g-ezwb](edi-easyjet-g-ezwb) |
 | FAA nationwide ground stop, 13 Nov 2026: departures and aircraft aloft over the contiguous US, against the FAA's account of the cause (preliminary, 1 Dec 2026) | https://youtu.be/RFNuKQGtDME | [faa-ground-stop-1113](faa-ground-stop-1113) |
 | Crosswind landings: the crab angle of every measurable landing at Heathrow (598) and Bristol (73) in the storm of 30 Nov 2026 — everyday flying, not an accident | https://youtu.be/I3a-RWjs46M | [crosswind-landings-2026-11-30](crosswind-landings-2026-11-30) |
-| Beechcraft 55 Baron, near Scurry, Kaufman County, Texas, 2 Dec 2026: the last 23 seconds of ADS-B data (NTSB investigating, no cause stated) | video link after upload | [kaufman-county-be55](kaufman-county-be55) |
+| Beechcraft 55 Baron, near Scurry, Kaufman County, Texas, 2 Dec 2026: the last 23 seconds of ADS-B data (NTSB investigating, no cause stated) | https://youtu.be/Rx-sXcXnFv8 | [kaufman-county-be55](kaufman-county-be55) |
 
 **Found a mistake?** Open an issue or comment under the video. We publish corrections here and say them in the next video.
 
