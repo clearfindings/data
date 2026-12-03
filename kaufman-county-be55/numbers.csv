@@ -1,0 +1,15 @@
+in_video,number,value,kind,how_obtained,file
+The flight,First ADS-B point,"22:30:55 UTC, over the runway at Mesquite Metro Airport (HQZ), 500 ft pressure, climbing, track 184°",measured,ADS-B position; runway ends from OurAirports (not yet checked against FAA NASR),adsb_points.csv
+The flight,Points archived,"223 (22:30:55–22:43:33 UTC, 12.6 min)",counted,adsb.lol trace,adsb_points.csv
+The flight,Transponder code,1200 (visual flight rules),measured,ADS-B squawk,adsb_points.csv
+Speed over the ground,"Wind near 5,000 ft","NOAA radar KFWS VAD 22:41:57 UTC: 187° 36 kt (ring around the radar, ~47 nm from the site); NOAA HRRR model 22Z: 160° 20 kt at 5,500 ft",measured / modelled,NOAA NEXRAD Level III NVW; NOAA HRRR,-
+The first slowdown,Ground speed,"122.4 kt at 22:37:35; ~75 kt by 22:38:34; 62–78 kt until 22:41:02 at 5,600–6,000 ft; minimum 32.8 kt at 22:41:17; 93.7 kt at 22:42:21",measured,ADS-B ground speed,adsb_points.csv
+The second slowdown,Ground speed,"93.7 kt (22:42:21) to 40.7 kt (22:43:08), 46.6 s; altitude 5,500–5,700 ft",measured,ADS-B ground speed,adsb_points.csv
+The second slowdown,Track,"164° to 112° (22:43:10), turning right",measured,ADS-B track,adsb_points.csv
+The second slowdown,Speed through the air,"radar wind: 127 → 63 kt; model wind: 114 → 57 kt (true airspeed, not indicated)",estimated,vector: ground velocity minus wind velocity; the airplane's ADS-B carries no airspeed,-
+Nine seconds,No position reports,"22:43:10–22:43:19 UTC (9.0 s); last before: 5500 ft, 42.2 kt",measured,gap between consecutive archived positions,adsb_points.csv
+The descent,Altitude lost,"5500 ft GPS (22:43:10) → 2475 ft GPS (22:43:33): 3025 ft in 22.7 s, average ~8000 ft/min",measured,"ADS-B GPS altitude; three repeated older altitude readings after the gap (22:43:19, 22:43:20, 22:43:29) left out",adsb_points.csv
+The descent,Descent rate reported by the aircraft,-7616 to -11072 ft/min (17 values),measured,ADS-B geometric vertical rate as sent,adsb_points.csv
+The descent,Movement over the ground,202 m from 22:43:19 to the last point (430 m from 22:43:10); track between 340° and 19°,measured,distance between ADS-B positions,adsb_points.csv
+The descent,Height above the ground at the last point,"about 2100 ft (ground 411 ft, USGS 3DEP)",estimated,"GPS altitude minus ground elevation; ADS-B GPS altitude is above the WGS84 ellipsoid (geoid here about −27 m), so above the ground it is closer to 2,150 ft",-
+The descent,Distance from County Road 4084,382 m,measured,last position to the OpenStreetMap road geometry (way 21048100),-
