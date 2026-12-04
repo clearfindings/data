@@ -1,0 +1,11 @@
+in_video,number,value,kind,how_obtained,file
+Intro,Takeoff,"runway 4L, about 10:39:40 a.m. EST (first airborne point 15:39:37.5 UTC)",measured,ADS-B position on the runway 4L centreline (OurAirports) and air/ground flag,adsb_points.csv
+The generator call,"""We just lost the generator""","about 10:41:50 a.m. EST, climbing through ~3,500 ft",radio + measured,LiveATC.net NY Departure recording (± a few s); ADS-B altitude at that time,adsb_points.csv
+The loops,Altitude on the loops,"about 5,000 ft (pressure altitude 4,600 ft + 403 ft for altimeter 30.34 inHg = 5,003 ft; GPS 4,925 ft above the WGS84 ellipsoid ≈ 5,030 ft above sea level with geoid ≈ -105 ft)",computed,"alt_qnh_est_ft = alt_baro_ft + (30.34 - 29.92) x 960 ft/inHg; METAR KJFK 041551Z A3034; recompute.py",adsb_points.csv
+The loops,Two loops off the south shore of Long Island,15:43-15:56 UTC (10:43-10:56 a.m. EST),measured,ADS-B track,adsb_points.csv
+Outro,Generator call to emergency declaration,7 min (15:41:50 -> 15:48:46 UTC),computed,times on the LiveATC recordings,-
+Outro,Emergency declaration to touchdown,18 min,computed,15:48:46 (radio) -> first on-ground point 16:06:51 UTC,adsb_points.csv
+Outro,Generator call to touchdown,25 min,computed,15:41:50 (radio) -> 16:06:51 UTC,adsb_points.csv
+Outro,In the air,27 min,computed,takeoff 15:39:40 -> first on-ground point 16:06:51 UTC,adsb_points.csv
+Landing,Runway,4L,computed,first on-ground positions lie on the runway 4L centreline (OurAirports runway ends),adsb_points.csv
+Landing,Touchdown time label,"11:06:55 a.m. EST in the video; the first on-ground point in the raw data is 16:06:51.1 UTC (the video's per-second track rounds to the next full second with an on-ground flag) — 4 s difference, noted here",correction,raw adsb.lol trace vs per-second interpolation,adsb_points.csv
