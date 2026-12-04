@@ -14,6 +14,7 @@ Each folder is one case: the numbers in the video and how each was obtained, the
 | Crosswind landings: the crab angle of every measurable landing at Heathrow (598) and Bristol (73) in the storm of 30 Nov 2026 — everyday flying, not an accident | https://youtu.be/I3a-RWjs46M | [crosswind-landings-2026-11-30](crosswind-landings-2026-11-30) |
 | Beechcraft 55 Baron, near Scurry, Kaufman County, Texas, 2 Dec 2026: the last 23 seconds of ADS-B data (NTSB investigating, no cause stated) | https://youtu.be/Rx-sXcXnFv8 | [kaufman-county-be55](kaufman-county-be55) |
 | North Atlantic, 2 Dec 2026: 1,011 crossings seen on both coasts — the night wave east, the day wave west, against ICAO NAT Doc 007's peak hours | video link after upload | [atlantic-night-2026-12-02](atlantic-night-2026-12-02) |
+| Aeronaves TSM 288, MD-83 XA-UZV: 7700 over Arkansas, past Memphis, landing at Nashville, 3 Dec 2026 CST (no official statement yet) | https://youtu.be/oUOFqf9NHz4 | [vtm288-bna](vtm288-bna) |
 
 **Found a mistake?** Open an issue or comment under the video. We publish corrections here and say them in the next video.
 

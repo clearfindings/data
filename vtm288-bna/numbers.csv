@@ -1,0 +1,10 @@
+in_video,number,value,kind,how_obtained,file
+The descent,Cruise altitude before the descent,"34,000 ft (33,950-33,975 ft pressure altitude)",measured,ADS-B barometric altitude (standard 29.92 inHg setting),adsb_points.csv
+The descent,Descent begins,"7:31:30 p.m. CST (last point at 33,950 ft 01:31:24.8 UTC, 33,200 ft at 01:31:43 UTC)",measured,ADS-B barometric altitude; recompute.py,adsb_points.csv
+The descent,Emergency code 7700 first seen,"7:34:51 p.m. CST (01:34:51.4 UTC) at 24,825 ft; emergency flag ""general""",measured,ADS-B squawk and emergency status,adsb_points.csv
+The descent,Time from descent start to 7700,3 min 20 s,computed,difference of the two times above,-
+The route,Turn toward Nashville,"7:39 p.m. CST, track 050 -> 075; 241 nm to Nashville (BNA) from that point",measured,ADS-B track; great-circle distance to BNA (OurAirports),adsb_points.csv
+The route,Closest point to Memphis (MEM),"14 nm at 7:50 p.m. CST (13.9 nm, 01:50:34 UTC)",computed,great-circle distance to MEM airport reference point (OurAirports),adsb_points.csv
+The landing,Runway,20R,computed,first on-ground position (36.123 / -86.684) lies on the runway 20R centreline (OurAirports runway ends),adsb_points.csv
+The landing,First on-ground point,8:28:59 p.m. CST (02:28:59 UTC),measured,ADS-B on-ground flag (can lag the real touchdown),adsb_points.csv
+What we know,From 7700 to touchdown,54 min and 305 nm,computed,time and summed great-circle distance between consecutive positions from first 7700 to first on-ground point; recompute.py,adsb_points.csv
