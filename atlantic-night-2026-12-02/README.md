@@ -1,6 +1,6 @@
 # The North Atlantic on 2 December 2026 — two waves, counted from open ADS-B
 
-Numbers behind the Clear Findings video "Why Planes Cross the Atlantic at Night — We Tracked 1,011 Flights in 24 Hours".
+Numbers behind the Clear Findings video "Why Planes Cross the Atlantic at Night — We Tracked 1,011 Flights" — https://youtu.be/MYitQuHsl18 (6 Dec 2026).
 
 | File | What it is |
 | --- | --- |

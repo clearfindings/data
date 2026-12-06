@@ -1,6 +1,6 @@
 # American 2118 (Airbus A319 N9010R) — generator failure after takeoff from JFK, two loops, return to runway 4L, 4 Dec 2026 (EST)
 
-Numbers behind the Clear Findings video "American A319 Loses a Generator Out of JFK | Real ATC + Flight Data" — https://youtu.be/drjtm5s8l00 **No official statement had been published when the video came out (4 Dec 2026).** The cause is given only in the crew's words on the radio ("generator failure"); nothing here goes beyond that.
+Numbers behind the Clear Findings video "American Jet Declares Emergency: \"We Just Lost the Generator\" [ATC]" (first title: "American A319 Loses a Generator Out of JFK | Real ATC + Flight Data") — https://youtu.be/drjtm5s8l00 **No official statement had been published when the video came out (4 Dec 2026).** The cause is given only in the crew's words on the radio ("generator failure"); nothing here goes beyond that.
 
 | File | What it is |
 | --- | --- |
