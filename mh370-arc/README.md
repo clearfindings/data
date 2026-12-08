@@ -1,6 +1,6 @@
 # MH370 — the seven Inmarsat arcs, recomputed (8 Dec 2026)
 
-Numbers behind the Clear Findings video on where the MH370 search resumed in December 2026 and why there.
+Numbers behind the Clear Findings video "The MH370 Search Is Back — Why Exactly Here?" — https://youtu.be/tSYpx12QOKk
 
 | File | What it is |
 | --- | --- |
