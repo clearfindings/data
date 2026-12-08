@@ -16,6 +16,7 @@ Each folder is one case: the numbers in the video and how each was obtained, the
 | North Atlantic, 2 Dec 2026: 1,011 crossings seen on both coasts — the night wave east, the day wave west, against ICAO NAT Doc 007's peak hours | video link after upload | [atlantic-night-2026-12-02](atlantic-night-2026-12-02) |
 | Aeronaves TSM 288, MD-83 XA-UZV: 7700 over Arkansas, past Memphis, landing at Nashville, 3 Dec 2026 CST (no official statement yet) | https://youtu.be/oUOFqf9NHz4 | [vtm288-bna](vtm288-bna) |
 | American 2118, A319 N9010R: generator failure after takeoff from JFK, two loops at ~5,000 ft, return to runway 4L, 4 Dec 2026 (no official statement yet) | https://youtu.be/drjtm5s8l00 | [aa2118-jfk](aa2118-jfk) |
+| Lufthansa 490, A340-300 D-AIGW: smoke in the cabin, 7700 over British Columbia after an 8-min data gap (36,000 → 25,000 ft), landed Seattle 16C, 7 Dec 2026 (no official statement yet) | https://youtube.com/shorts/QSjD2mxzx7A | [dlh490-sea](dlh490-sea) |
 
 **Found a mistake?** Open an issue or comment under the video. We publish corrections here and say them in the next video.
 
