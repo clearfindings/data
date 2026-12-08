@@ -1,0 +1,14 @@
+in_video,number,value,kind,how_obtained,source
+The last message,Last full satellite message,"00:19:29 UTC, 8 Mar 2014 (log-on request from the aircraft)",published,Inmarsat log,"MH370 Data Communication Logs (Malaysia DCA, 27 May 2014) p.41; Ashton et al. 2015 Table 6"
+Seven messages,BTO of the 7th arc,"18,400 us (log 23,000 us minus the fixed 4,600 us offset for log-on requests)",published,Inmarsat,"Ashton et al. 2015 Table 6 note (1), sect. 3.3"
+From time to distance,Calibration bias,"-495,679 us (mean of 17 measurements at Kuala Lumpur before take-off)",published,Inmarsat,"Ashton et al. 2015 eq. (1), Table 3"
+From time to distance,Aircraft to satellite at 00:19:29 UTC,"37,862 km",computed,arcs.py (eq. 1 with Tables 2, 4, 6),arcs.json
+One distance one circle,7th arc angular radius,"44.2 deg (about 4,920 km over the surface) around the sub-satellite point",computed,arcs.py,arcs.json
+One distance one circle,Arc growth 19:41 to 00:19,"29.1 deg to 44.2 deg; about 1,680 km farther from the sub-satellite point",computed,arcs.py,arcs.json
+The last arc,Length of the 7th arc from 10S to 40S,"about 4,160 km",computed,"great-circle sum along the arc (arcs.py point_on_arc)",arcs.json
+Why there,7th arc between 33S and 36S,"about 480 km",computed,same,arcs.json
+Why there,Distance from our arc to UGIB 2020 crossing estimate (34.23S 93.78E),"under 10 km (8.7 km shortest distance)",computed,"spherical Earth vs ellipsoid",arcs.json
+The search now,Area left for the 2026-27 campaign,"7,428.54 km2",published,Malaysian transport minister 29 Jun 2026,The Star
+The search now,Already surveyed 2025-26,"about 7,571 km2 in 28 days",published,AAIB Malaysia 8 Mar 2026,The Star
+The search now,Searched 2014-17 (ATSB),"more than 120,000 km2",published,ATSB 3 Oct 2017,The Operational Search for MH370 p.3-4
+The search now,Searched 2018 (Ocean Infinity),"more than 112,000 km2",published,AP 29 May 2018,phys.org
