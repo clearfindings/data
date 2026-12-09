@@ -1,0 +1,18 @@
+what,value,kind,how
+"sound heard, CVR",14:33:24 MST,report,NTSB final report WPR25FA088 p. 4
+altitude at 14:33:24,"~5,900 ft (5,888 pressure altitude)",broadcast,ADS-B interpolated to the second
+ground speed at 14:33:24,~205 kt,broadcast,ADS-B interpolated to the second
+distance to where it stopped at 14:33:24,~11 nm (10.9),calculated,great-circle distance to the accident site coordinates in the report (p. 13)
+"gear down, left inboard unsafe, CVR",14:35:58 MST,report,NTSB final report p. 4
+height above the airport at 14:35:58,"~2,100 ft (3,654 − 1,510)",calculated,pressure altitude minus field elevation 1510 ft (report p. 12); not corrected for the altimeter setting 29.97
+distance at 14:35:58,~6 nm (5.9),calculated,as above
+"golf-course video start",14:37:52 MST,report,NTSB final report p. 5
+height above the airport at 14:37:52,~330 ft (1841 − 1510),calculated,as above
+ground speed at 14:37:52,~120 kt,broadcast,ADS-B
+touchdown,14:38:16 MST,report,NTSB final report p. 6
+ground speed at touchdown,~112 kt (112.4 at 14:38:15.0),broadcast,ADS-B; NTSB figure 3 also shows 112 kts
+last ADS-B point,14:38:34.8 MST · 55 kt · track 200°,broadcast,ADS-B
+track change touchdown to last point,~25° left (224.6° → 200.1°),calculated,difference of broadcast tracks
+distance touchdown to last point,~840 m (844),calculated,great-circle distance from the 14:38:15.0 point
+last point to the accident site,~70 m (71),calculated,great-circle distance
+impact,14:38:36 MST,report,NTSB final report p. 12
