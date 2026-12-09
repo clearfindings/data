@@ -3,8 +3,8 @@ Intro,Flight,"American 1049, Boeing 737-800 N902NN (ICAO ac77d3), Knoxville (TYS
 Route,Top of descent,"from 38,000 ft (pressure altitude) at about 12:29 UTC",measured,ADS-B,adsb_points.csv
 Route,First squawk 7700,"12:34:09 UTC at 22,550 ft",measured,ADS-B squawk field,adsb_points.csv
 Radio,Mayday call,"12:35:01 UTC on DFW Regional Approach Feeder East 125.025",measured,LiveATC recording (checked by ear),-
-Gap,Distance at the Mayday,"60.7 nm in a straight line to the runway 17C threshold, at 21,025 ft (12:35:00 UTC)",computed,great-circle distance; threshold from OurAirports,adsb_points.csv
+Gap,Distance at the Mayday call on approach,"60.7 nm in a straight line to the runway 17C threshold, at 21,025 ft (12:35:00 UTC)",computed,great-circle distance; threshold from OurAirports,adsb_points.csv
 Gap,Descent after the Mayday,"up to about 2,000 ft/min (12:34:32-12:42:05 UTC; mean about 1,750), track 242-245 deg until the turn to final at 12:48",measured,ADS-B vertical rate and track,adsb_points.csv
 Panel,Distance flown,"63.6 nm along the track from the Mayday point to the last ADS-B point",computed,sum of segment distances,adsb_points.csv
 Land,Last ADS-B point,"12:51:26 UTC, 600 ft pressure altitude (~230 ft above the airport at altimeter 30.16), 0.7 nm before the 17C threshold, 158 kt",measured,ADS-B; altimeter from the approach frequency at 12:39:31,adsb_points.csv
-Land,Mayday to touchdown,"about 17 min (12:35:01 to ~12:51:42 UTC; touchdown estimated as 0.7 nm at 158 kt after the last point)",computed,estimate,adsb_points.csv
+Land,Approach Mayday to touchdown,"about 17 min (12:35:01 to ~12:51:42 UTC; touchdown estimated as 0.7 nm at 158 kt after the last point)",computed,estimate,adsb_points.csv
