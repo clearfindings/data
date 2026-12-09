@@ -10,7 +10,7 @@ Numbers behind the Clear Findings Short "American 1049 Engine Failure: What Did 
 ## How
 - Positions: adsb.lol trace of 9 Dec 2026 (ODbL 1.0), ICAO ac77d3.
 - Altitudes are pressure altitude as broadcast (standard setting). Near the airport, the local altimeter was 30.16, so true altitude is about 240 ft higher than the broadcast value.
-- The data ends at 12:51:26 UTC, 0.6 nm before the threshold — receiver coverage near the ground, not the aircraft stopping.
+- The data ends at 12:51:26 UTC, 0.7 nm before the threshold — receiver coverage near the ground, not the aircraft stopping.
 - Times in the video are CST (UTC - 6).
 - Radio: LiveATC.net — DFW Regional Approach Feeder East 125.025 and Final 17C 127.075, DFW Tower 135.7 (1230Z files). Radio times are from the recordings (± a few seconds). The quotes were checked by ear.
 - Runway coordinates: OurAirports (public domain).
