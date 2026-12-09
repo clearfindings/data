@@ -8,3 +8,12 @@ Gap,Descent after the Mayday,"up to about 2,000 ft/min (12:34:32-12:42:05 UTC; m
 Panel,Distance flown,"63.6 nm along the track from the Mayday point to the last ADS-B point",computed,sum of segment distances,adsb_points.csv
 Land,Last ADS-B point,"12:51:26 UTC, 600 ft pressure altitude (~230 ft above the airport at altimeter 30.16), 0.7 nm before the 17C threshold, 158 kt",measured,ADS-B; altimeter from the approach frequency at 12:39:31,adsb_points.csv
 Land,Approach Mayday to touchdown,"about 17 min (12:35:01 to ~12:51:42 UTC; touchdown estimated as 0.7 nm at 158 kt after the last point)",computed,estimate,adsb_points.csv
+Long,Course on the direct-ZINGG call,"242 deg (242.1-243.1 at 12:35:34-12:36:10 UTC), 58 nm to the 17C threshold",measured,ADS-B track and great-circle distance,adsb_points.csv
+Long,Cleared down to 3000 ft at pilot's discretion,"15,800 ft (15,775) and 47 nm at 12:37:47 UTC",measured,ADS-B,adsb_points.csv
+Long,Altimeter 30.16,"+240 ft: (30.16 - 29.92) x 1000 = true altitude above the pressure altitude shown",computed,local setting from the approach frequency 12:39:31 UTC,-
+Long,Handoff to the final controller,"10,400 ft (10,425), 33 nm, 246 kt at 12:41:07 UTC",measured,ADS-B,adsb_points.csv
+Long,Course for 13 minutes,"241.2-245.6 deg, 12:35-12:48 UTC",measured,ADS-B track,adsb_points.csv
+Long,Cleared to 2300 ft,"3,750 ft and 13 nm at 12:46:23 UTC",measured,ADS-B,adsb_points.csv
+Long,DFW in sight,"10.5 nm, 199 kt at 12:47:24 UTC",measured,ADS-B,adsb_points.csv
+Long,To the tower on 135.7,"7.2 nm, 2,100 ft at 12:49:00 UTC",measured,ADS-B,adsb_points.csv
+Both,Cleared to land,"6.0 nm to the 17C threshold, 157 kt at 12:49:27 UTC",measured,ADS-B and great-circle distance,adsb_points.csv
