@@ -1,6 +1,6 @@
 # American 1049 (Boeing 737-800 N902NN) — engine failure, Mayday, landed Dallas-Fort Worth runway 17C, 9 Dec 2026
 
-Numbers behind two Clear Findings videos: the Short "American 1049 Engine Failure: What Did ATC Say?" (https://youtube.com/shorts/9mtNSda2KPs) and the long video "American Airlines 1049 Engine Failure: Mayday at 21,000 Feet" (https://youtu.be/k1EYWgkSQEs). Rows marked «Long» in numbers.csv are used only in the long video.
+Numbers behind two Clear Findings videos: the Short "American 1049 Engine Failure: What Did ATC Say?" (https://youtube.com/shorts/9mtNSda2KPs) and the long video "American 1049 Engine Failure: 737 Mayday Into DFW at 21,000 Feet [ATC]" (https://youtu.be/k1EYWgkSQEs). Rows marked «Long» in numbers.csv are used only in the long video.
 
 | File | What it is |
 | --- | --- |
