@@ -1,0 +1,10 @@
+id,value,unit,what,how
+bow_to_westbound_span,560,ft,"tanker's bow north of the CCC westbound span, about 12:26 CST",NTSB DCA27MM003 «What Happened» (updated 9 Dec 2026): «its bow was about 560 feet north of the westbound span»
+berth_to_eastbound_span,215,ft,"American Heritage's berth south of the eastbound span",NTSB: «about 215 feet south of the eastbound span»
+gap_between_spans,419,ft,"between the two CCC spans at the channel",OpenStreetMap ways 59657208 (lat ≈ 29.93890) and 24012355 (lat ≈ 29.93775): 0.00115° × 110 900 m/° = 127.6 m
+bow_to_berth_north_south,1194,ft,"north–south distance between NTSB's two positions (video: about 1,200 ft)",560 + 419 + 215 — not the path; the tanker also swung toward the bank
+tanker_lengths,2.3,,"1,194 ft in the tanker's 525-ft lengths (video: less than two and a half)",1194 / 525
+speed_ft_per_s,18.7,ft/s,"11.1 kt in feet per second (video: about 19)",11.1 × 1.6878
+own_length_s,28,s,"time to cover 525 ft at 11.1 kt (video: under half a minute)",525 / 18.7
+travel_2min_ft,1730,ft,"distance in ~2 min slowing 11.1 → 6 kt, linear (video: roughly 1,500–1,800)",(11.1 + 6) / 2 × 1.6878 × 120; ±15 s on the «about» times gives ≈ 1,500–1,950
+current_check_belle_chasse,0.5–0.9,kt,"USGS 07374525 mean velocity 13 Nov 12:15–12:30 CST (0.87–1.49 ft/s); about 20 river miles downstream — a check only",waterservices.usgs.gov; NTSB: «against a current of 1 knot»
