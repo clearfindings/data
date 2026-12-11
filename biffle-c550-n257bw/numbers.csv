@@ -1,0 +1,15 @@
+id,value,unit,local_est,what,how
+first_point,2859,ft MSL,10:10:01,first ADS-B message we have,"pressure altitude 2,600 + 259"
+climb_rate_max,5376,ft/min,10:10:14,fastest climb,vertical rate as broadcast
+top_of_climb,4709,ft MSL,10:10:56,highest point,"pressure altitude 4,450 + 259"
+gs_top,147,kt,10:10:56,ground speed at the top,as broadcast (147.1)
+alt_1011,4584,ft MSL,10:11:00,"height when the report says control changed hands (report: about 4,500 ft msl)",pressure altitude + 259
+descent_rate_max,-4544,ft/min,10:11:43,steepest descent,vertical rate as broadcast
+gs_max,246,kt,10:11:52,"highest ground speed, at 2,734 ft MSL",as broadcast (246.2)
+ias_est_at_gs_max,219,kt,10:11:52,"airspeed — OUR estimate, ±10 kt (video: about 220)",ground speed minus the KGSO 12Z wind at that height (216°/19 kt) → true → indicated by density
+second_top,3260,ft MSL,10:12:06,climbs a little again,"pressure altitude 3,000 + 259"
+last_full_message,2634,ft MSL,10:12:24,last message with speed and track,"pressure altitude 2,375 + 259"
+last_point,1959,ft MSL,10:13:07,"single message, no speed or track (report: about 1,870 ft msl about 10:13)","pressure altitude 1,700 + 259"
+turn_total,-203,deg,10:10:01–10:12:24,"track change, left (negative) — about 200° in the video",sum of track changes between messages
+gtn_gap_covered,143,s,10:09:37–10:14:12,seconds of the Garmin's 275-s airspeed gap covered by continuous ADS-B,10:10:01 → 10:12:24
+qnh_correction,259,ft,,standard pressure (29.92) → that morning's 30.19 inHg,(30.19 − 29.92) × 960 ft/inHg; exact altimeter formula +240…+246 ft — below the 25-ft ADS-B step
