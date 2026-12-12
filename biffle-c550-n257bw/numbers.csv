@@ -1,21 +1,23 @@
 id,value,unit,local_est,what,how
-first_point,2859,ft MSL,10:10:01,first ADS-B message we have,"pressure altitude 2,600 + 259"
+first_point,2705,ft MSL,10:10:01,first ADS-B message we have,"GNSS height 2,600 + 105 (geoid)"
 climb_rate_max,5376,ft/min,10:10:14,fastest climb,vertical rate as broadcast
-top_of_climb,4709,ft MSL,10:10:56,highest point,"pressure altitude 4,450 + 259"
+top_of_climb,4555,ft MSL,10:10:56,highest point,"GNSS height 4,450 + 105 (geoid)"
 gs_top,147,kt,10:10:56,ground speed at the top,as broadcast (147.1)
-alt_1011,4584,ft MSL,10:11:00,"height when the report says control changed hands (report: about 4,500 ft msl)",pressure altitude + 259
+alt_1011,4430,ft MSL,10:11:00,"height when the report says control changed hands (report: about 4,500 ft msl)","GNSS height 4,325 + 105 (geoid)"
 descent_rate_max,-4544,ft/min,10:11:43,steepest descent,vertical rate as broadcast
-gs_max,246,kt,10:11:52,"highest ground speed, at 2,734 ft MSL",as broadcast (246.2)
-ias_est_at_gs_max,219,kt,10:11:52,"airspeed — OUR estimate, ±10 kt (video: about 220)",ground speed minus the KGSO 12Z wind at that height (216°/19 kt) → true → indicated by density
-second_top,3260,ft MSL,10:12:06,climbs a little again,"pressure altitude 3,000 + 259"
-last_full_message,2634,ft MSL,10:12:24,last message with speed and track,"pressure altitude 2,375 + 259"
-last_point,1959,ft MSL,10:13:07,"single message, no speed or track (report: about 1,870 ft msl about 10:13)","pressure altitude 1,700 + 259"
+gs_max,246,kt,10:11:52,"highest ground speed, at 2,580 ft MSL",as broadcast (246.2)
+ias_est_at_gs_max,221,kt,10:11:52,"airspeed — OUR estimate, ±10 kt (video: about 220)",ground speed minus the KGSO 12Z wind at that height (210°/18 kt) → true → indicated by density
+second_top,3105,ft MSL,10:12:06,climbs a little again,"GNSS height 3,000 + 105 (geoid)"
+last_full_message,2480,ft MSL,10:12:24,last message with speed and track,"GNSS height 2,375 + 105 (geoid)"
+last_point,1805,ft MSL,10:13:07,"single message, no speed or track (report: about 1,870 ft msl about 10:13)","GNSS height 1,700 + 105 (geoid)"
 turn_total,-203,deg,10:10:01–10:12:24,"track change, left (negative) — about 200° in the video",sum of track changes between messages
 gtn_gap_covered,143,s,10:09:37–10:14:12,seconds of the Garmin's 275-s airspeed gap covered by continuous ADS-B,10:10:01 → 10:12:24
-climb_up,1850,ft,10:10:01–10:10:56,"climb in 55 s — the title's 'up nearly 2,000 ft' (video: ≈ 1,850 ft up in 55 s)","top_of_climb − first_point: 4,709 − 2,859"
-descent_down,1975,ft,10:10:56–10:11:50,"descent in 54 s, to 2,734 ft MSL — 'then gave it all back' (video: ≈ 1,975 ft down in 54 s)","4,709 − 2,734 (pressure altitude 4,450 → 2,475)"
+climb_up,1850,ft,10:10:01–10:10:56,"climb in 55 s — the title's 'up nearly 2,000 ft' (video: ≈ 1,850 ft up in 55 s)","top_of_climb − first_point: 4,555 − 2,705"
+descent_down,1975,ft,10:10:56–10:11:50,"descent in 54 s, to 2,580 ft MSL — 'then gave it all back' (video: ≈ 1,975 ft down in 54 s)","4,555 − 2,580 (GNSS height 4,450 → 2,475)"
 cloud_layer_1_msl,2170,ft MSL,10:15,"METAR SVH 15:15Z BKN012 above sea level (video: about 2,200)","1,200 ft above the field + 968 ft field elevation (AirNav 967.8)"
 cloud_layer_2_msl,3170,ft MSL,10:15,"METAR SVH 15:15Z BKN022 above sea level (video: about 3,200)","2,200 + 968"
 cloud_layer_3_msl,5970,ft MSL,10:15,"METAR SVH 15:15Z OVC050 above sea level (video: about 6,000)","5,000 + 968"
 rwy28_end_elevation,957,ft MSL,,runway 28 end; the report has the jet at 984 ft at 10:15:18 — about 27 ft above it,AirNav KSVH (FAA data effective 26 Nov 2026): 956.9 ft
-qnh_correction,259,ft,,standard pressure (29.92) → that morning's 30.19 inHg,(30.19 − 29.92) × 960 ft/inHg; exact altimeter formula +240…+246 ft — below the 25-ft ADS-B step
+final_path_3d,1,nm,≈10:14:50–10:15:23,length of the 3D final-approach path drawn from the report's words (video: ≈ 1 nm),"lined up ≈10:14:50 (report) → first identified point of impact 1,380 ft before runway 28 (report); drawn, not from ADS-B"
+geoid_correction,105,ft,,"GNSS height (WGS84 ellipsoid, as broadcast) → height above sea level",NOAA NGS GEOID18 geoid height −32.05 m at 35.748 N 81.051 W
+pressure_alt_offset,259,ft,,used only for air density in the airspeed estimate: pressure altitude ≈ MSL − 259 ft,"(30.19 − 29.92) × 960 ft/inHg, airport 30.19 inHg that morning"
