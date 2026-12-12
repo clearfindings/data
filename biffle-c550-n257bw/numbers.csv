@@ -12,4 +12,10 @@ last_full_message,2634,ft MSL,10:12:24,last message with speed and track,"pressu
 last_point,1959,ft MSL,10:13:07,"single message, no speed or track (report: about 1,870 ft msl about 10:13)","pressure altitude 1,700 + 259"
 turn_total,-203,deg,10:10:01–10:12:24,"track change, left (negative) — about 200° in the video",sum of track changes between messages
 gtn_gap_covered,143,s,10:09:37–10:14:12,seconds of the Garmin's 275-s airspeed gap covered by continuous ADS-B,10:10:01 → 10:12:24
+climb_up,1850,ft,10:10:01–10:10:56,"climb in 55 s — the title's 'up nearly 2,000 ft' (video: ≈ 1,850 ft up in 55 s)","top_of_climb − first_point: 4,709 − 2,859"
+descent_down,1975,ft,10:10:56–10:11:50,"descent in 54 s, to 2,734 ft MSL — 'then gave it all back' (video: ≈ 1,975 ft down in 54 s)","4,709 − 2,734 (pressure altitude 4,450 → 2,475)"
+cloud_layer_1_msl,2170,ft MSL,10:15,"METAR SVH 15:15Z BKN012 above sea level (video: about 2,200)","1,200 ft above the field + 968 ft field elevation (AirNav 967.8)"
+cloud_layer_2_msl,3170,ft MSL,10:15,"METAR SVH 15:15Z BKN022 above sea level (video: about 3,200)","2,200 + 968"
+cloud_layer_3_msl,5970,ft MSL,10:15,"METAR SVH 15:15Z OVC050 above sea level (video: about 6,000)","5,000 + 968"
+rwy28_end_elevation,957,ft MSL,,runway 28 end; the report has the jet at 984 ft at 10:15:18 — about 27 ft above it,AirNav KSVH (FAA data effective 26 Nov 2026): 956.9 ft
 qnh_correction,259,ft,,standard pressure (29.92) → that morning's 30.19 inHg,(30.19 − 29.92) × 960 ft/inHg; exact altimeter formula +240…+246 ft — below the 25-ft ADS-B step
