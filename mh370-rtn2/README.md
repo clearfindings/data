@@ -1,6 +1,21 @@
 # MH370 — Run the Numbers case 02: a 25 km line, 4,000 km long (Dec 2026)
 
-Numbers behind the Clear Findings video "MH370: A 25 km Line, 4,000 km Long — Why 232,000 km² Found Nothing" (link after release).
+Numbers behind the Clear Findings video "MH370 Search: Why Does It Keep Coming Back to One Line?" — https://youtu.be/_jHtVLxZPDo (the data and method below stand on their own; the video just walks through them on a globe).
+
+## Try it
+```
+pip install pyproj
+python3 arcs.py arcs.json      # recomputes the seven rings from the published values
+```
+
+## The idea in one paragraph
+After radar contact was lost, MH370's satellite terminal kept answering hourly "handshakes" from Inmarsat's ground station in Perth. Each reply carries a timing value (BTO, burst timing offset): how long the signal took ground station → satellite → aircraft → satellite → ground station. Subtract the known fixed delays and you get the distance from the satellite to the aircraft. One distance at one moment is a ring on the Earth's surface. Seven handshakes give seven rings; the 7th (00:19 UTC) is the last, and every search since 2014 has been near it.
+
+## How wide is the 7th ring?
+- The BTO measurements are noisy. For the 00:19 log-on request DSTG (Davey et al. 2016, Table 10.1) gives σ ≈ 63 µs; the hourly handshakes are σ ≈ 29 µs.
+- 63 µs of round-trip timing ≈ ±9.4 km in range to the satellite (c·σ/2).
+- Projected on the surface at that geometry (dr/ds ≈ 0.78) that is about ±12 km: the line is roughly 25 km wide at ±1σ, and more than 4,000 km long.
+- BTO alone says nothing about where along the ring; the direction comes from BFO (frequency), which is the investigators' analysis, not ours.
 
 | File | What it is |
 | --- | --- |
