@@ -1,0 +1,20 @@
+quantity,value,unit,source_or_method
+light time,18:55:37,UTC,"Iannello 13 Dec 2026 (analysis: Ulich & Bodin), mh370.radiantphysics.com"
+light position at sea level,"5.36855 N, 94.12915 E",deg,Iannello 13 Dec 2026
+light position corrected for FL380,"5.35385 N, 94.21238 E",deg,Iannello 13 Dec 2026
+last military radar,18:22:12,UTC,"Malaysian Safety Investigation Report 2018: 10 nm after waypoint MEKAR"
+radar point used,"6.5745 N, 96.3393 E",deg,"ours: MEKAR (eAIP Malaysia ENR 4.4) + 10 nm along N571 (bearing to NILAM)"
+radar point to light,271,km,"ours: WGS84 geodesic"
+time radar to light,33 min 25 s,,difference of the two times
+average speed if flown straight,263,kt,ours
+distance at 470 kt in that time,485,km,"ours; 470 kt is an assumed cruise speed"
+track,186,deg true (constant),"Iannello: 'a constant true track of approximately 186° after the final turn south'"
+ring 2 (19:41:03) crossings on the track,"465 and 1056",km from the light,"ours: the track runs within ~7 km of ring 2 between them"
+ring 3 (20:41:05) crossing,1547,km from the light,"ours: 475 kt average from the light"
+ring 4 (21:41:27) crossing,2459,km from the light,"ours: 480 kt average"
+ring 5 (22:41:22) crossing,3372,km from the light,"ours: 484 kt average"
+ring 6 (00:10:59) crossing,4646,km from the light,"ours: 477 kt average"
+ring 7 (00:19:29) crossing,4759,km from the light,"ours: 476 kt average; at 37.40 S"
+segment speeds,"490 / 494 / 460 / 430",kt,"ours: ring 3-4 / 4-5 / 5-6 / 6-7"
+7th arc 37.40 S to 34.2 S,542,km along the arc,"ours (arc at 10 km); 34.2 S per Iannello = basis of the current search (UGIB 2020)"
+7th arc 37.40 S to 35.6 S,315,km along the arc,"ours; 35.6 S 92.8 E: ATSB 2017, conditional on the March 2014 satellite objects being MH370"
