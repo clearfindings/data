@@ -26,7 +26,14 @@ prev = None
 for k in range(2, 8):
     r = [rng(la, lo, A[k]["sat_ecef_km"]) - A[k]["range_km"] for la, lo in pts]
     xs = [i for i in range(1, len(r)) if (r[i - 1] > 0) != (r[i] > 0)]
-    i = xs[-1]; dt = (sec(A[k]["utc"]) - T0) / 3600
-    line = f"ring {k} {A[k]['utc'][:8]}: crossings {[(round(pts[j][0], 2), round(cum[j])) for j in xs]} · avg {cum[i] / dt / 1.852:.0f} kt from the light"
+    dt = (sec(A[k]["utc"]) - T0) / 3600
+    if k == 2:   # the track grazes ring 2: report how far from the ring the aircraft would be at a cruise speed
+        for kt in (450, 475, 500):
+            j = min(range(len(cum)), key=lambda n: abs(cum[n] - kt * 1.852 * dt))
+            print(f"ring 2 {A[k]['utc'][:8]}: at {kt} kt the aircraft is {r[j]:+.1f} km in range from the ring "
+                  f"(BTO σ 29 µs ≈ 4.3 km) · track within ring 2 between {[(round(pts[n][0], 2), round(cum[n])) for n in xs]} (lat, km)")
+        continue
+    i = xs[-1]
+    line = f"ring {k} {A[k]['utc'][:8]}: crossing {round(pts[i][0], 2)}° at {round(cum[i])} km · avg {cum[i] / dt / 1.852:.0f} kt from the light"
     if prev: line += f" · segment {(cum[i] - prev[1]) / ((sec(A[k]['utc']) - prev[0]) / 3600) / 1.852:.0f} kt"
     print(line); prev = (sec(A[k]["utc"]), cum[i])

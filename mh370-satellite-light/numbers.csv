@@ -9,7 +9,7 @@ time radar to light,33 min 25 s,,difference of the two times
 average speed if flown straight,263,kt,ours
 distance at 470 kt in that time,485,km,"ours; 470 kt is an assumed cruise speed"
 track,186,deg true (constant),"Iannello: 'a constant true track of approximately 186° after the final turn south'"
-ring 2 (19:41:03) crossings on the track,"465 and 1056",km from the light,"ours: the track runs within ~7 km of ring 2 between them"
+ring 2 (19:41:03),-6.2,km in range at 475 kt,"ours: the track grazes ring 2 (inside it between 465 and 1056 km); at 450-500 kt the aircraft is 5.6-6.6 km inside, ~1.4 sigma (BTO sigma 29 us = 4.3 km)"
 ring 3 (20:41:05) crossing,1547,km from the light,"ours: 475 kt average from the light"
 ring 4 (21:41:27) crossing,2459,km from the light,"ours: 480 kt average"
 ring 5 (22:41:22) crossing,3372,km from the light,"ours: 484 kt average"
