@@ -1,6 +1,6 @@
 # MH370 — the satellite light, checked against the rings (Dec 2026)
 
-Numbers behind the Clear Findings video on the Suomi NPP "candidate light" (link added on release). On 13 Dec 2026 Victor Iannello posted a summary of an analysis by Bobby Ulich and Fredrik Bodin: a point of light in the VIIRS Day/Night Band over the Andaman Sea at 18:55:37 UTC on 7 March 2014, which they think may have been MH370's tail logo lights ("a hypothesis supported by several lines of circumstantial evidence rather than a confirmed identification"; a fishing vessel "remains unresolved"). Their papers were not public as of 15 Dec 2026.
+Numbers behind the Clear Findings video "A NASA Satellite Saw One Light. Was It MH370?" — https://youtu.be/1LWB2TMI6Uw On 13 Dec 2026 Victor Iannello posted a summary of an analysis by Bobby Ulich and Fredrik Bodin: a point of light in the VIIRS Day/Night Band over the Andaman Sea at 18:55:37 UTC on 7 March 2014, which they think may have been MH370's tail logo lights ("a hypothesis supported by several lines of circumstantial evidence rather than a confirmed identification"; a fishing vessel "remains unresolved"). Their papers were not public as of 15 Dec 2026.
 
 ## What we checked
 1. **Radar gap.** From the last military radar position (10 nm past MEKAR on N571, 18:22:12) to the light is 271 km in a straight line, 33 min 25 s — 263 kt on average. A 777 at ~470 kt covers ~485 km in that time. So either the aircraft did not fly straight there, or the light was not the aircraft. (Their route makes a final turn south before the light.)
