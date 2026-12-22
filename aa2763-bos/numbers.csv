@@ -1,0 +1,19 @@
+in_video,number,value,kind,how_obtained,file
+Cold open,First call on tape,"17:44:07 UTC, FL290",measured,LiveATC.net ZBW Remsen 1730Z file (± a few seconds),
+Cold open,Before the emergency code,96 s (17:44:07 to 17:45:43 UTC),calculated,radio time vs first ADS-B message with squawk 7700,adsb_points.csv
+Route,People on board,166,quoted,"crew to Boston Center, 17:46:57 UTC",
+Warning,Warning to breaking off,38 min (17:47:53 to 18:25:53 UTC),calculated,radio times,
+East,Check-in with Boston Approach,"18:16:28 UTC, 16 nm from 33L threshold, 28 min after the warning call",measured,radio time and ADS-B position,adsb_points.csv
+Break,Distance when the crew broke off,13.8 nm,calculated,ADS-B at 18:25:53 to 33L threshold,adsb_points.csv
+Turn,Turn away,"18:26:12 UTC, 12.9 nm",measured,ADS-B track leaves 315°,adsb_points.csv
+Wait,"""A while""",81 s (18:29:48.6 to 18:31:09.5 UTC),calculated,radio times,
+Wait,Distance when asking to come back,23 nm,calculated,ADS-B at 18:31:10,adsb_points.csv
+Delta,Distance between the two jets,27 nm,calculated,ADS-B of N900UW and N824NW at 18:33:24 UTC,
+Delta,Delta 155 lands after American,"less than 3 min (American over the threshold 18:42:46, Delta touchdown about 18:45:25-18:45:30 UTC)",measured,ADS-B,
+Ready,"Turn away to ""ready""",8 min (18:26:12 to 18:34:23 UTC),calculated,ADS-B and radio time,adsb_points.csv
+Wind,Tower wind,"290° at 24 kt, gust 39 kt",quoted,"LiveATC.net KBOS Tower, 18:38:58 UTC",
+Wind,Crosswind in the gust,about 25 kt from the left (24.5); headwind about 30 kt,calculated,39 kt x sin / cos of 39°: wind 290° magnetic minus 14° W declination (NOAA WMM-2025: 13.9° W) = 276° true; runway 315° true,
+Land,Turn away to runway start,"16.6 min, 47.6 nm flown",calculated,"sum of ADS-B segments, 18:26:12 to 18:42:46 UTC",adsb_points.csv
+Land,Ground speed at the threshold,129 kt,measured,ADS-B,adsb_points.csv
+Ground,Stop position,"1.21 nm, about 7,350 ft from the threshold, stopped by 18:43:58 UTC",calculated,ADS-B antenna position (± a few hundred ft),adsb_points.csv
+Ground,Runway left,"roughly 2,700 ft",calculated,"10,083 ft (OurAirports) minus 7,350 ft",
