@@ -18,9 +18,11 @@ Each folder is one case: the numbers in the video and how each was obtained, the
 | American 2118, A319 N9010R: generator failure after takeoff from JFK, two loops at ~5,000 ft, return to runway 4L, 4 Dec 2026 (no official statement yet) | https://youtu.be/drjtm5s8l00 | [aa2118-jfk](aa2118-jfk) |
 | Lufthansa 490, A340-300 D-AIGW: smoke in the cabin, 7700 over British Columbia after an 8-min data gap (36,000 → 25,000 ft), landed Seattle 16C, 7 Dec 2026 (no official statement yet) | https://youtube.com/shorts/QSjD2mxzx7A | [dlh490-sea](dlh490-sea) |
 | MH370: the seven Inmarsat arcs recomputed from the published BTO values; where the December 2026 search is and why (8 Dec 2026) | https://youtu.be/tSYpx12QOKk | [mh370-arc](mh370-arc) |
+| Cessna 210L N29002, near Horn Island, Mississippi, 24 Nov 2026: the last seconds in the NTSB preliminary report and what the open ADS-B archive kept (NTSB CEN27FA053, no cause determined) | https://youtu.be/esZGpVLkdhI | [horn-island-c210](horn-island-c210) |
+| Learjet 60 N722BD: the tail pieces, run backward through the wind — our calculation, two winds (NTSB ERA27MA026, no cause determined) | https://youtu.be/q3Rk0pIGybE | [learjet-n722bd-tail](learjet-n722bd-tail) |
 | American 2763, A321 N900UW: "a single hydraulic system failure", 7700 over New York State, one approach broken off, landing at Boston 33L, 21 Dec 2026 (no official statement found as of 22 Dec) | https://youtu.be/TqPZvt_-0Cs | [aa2763-bos](aa2763-bos) |
 
-**Found a mistake?** Open an issue or comment under the video. We publish corrections here and say them in the next video.
+**Found a mistake?** Open an issue or comment under the video. We publish corrections here — see [CORRECTIONS.md](CORRECTIONS.md) — and say them in the next video.
 
 ## Licenses
 - ADS-B points: from adsb.lol, [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The CSV files derived from them are under the same license.

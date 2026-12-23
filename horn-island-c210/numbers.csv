@@ -1,0 +1,29 @@
+in_video,number,value,kind,how_obtained,source
+4:25,No ADS-B message,31.25 s (2:37:49.51 to 2:38:20.76 p.m. CST),calculated,time between the last two points in the archive,adsb_points.csv
+4:29; map 1:39,Level flight in our data,"8,800 or 8,900 ft pressure altitude from 2:25:08 to 2:37:49 p.m. CST (12 min 41 s); 142 points, no other value",calculated,set of altitudes in that window; steps of 100 ft,adsb_points.csv
+4:35,Direction before the gap,88 degrees (east),broadcast,track of the last point before the gap,adsb_points.csv
+4:37,Our last point,"8,000 ft pressure altitude (8,200 ft GPS) at 2:38:20.76 p.m. CST",broadcast,last point in the archive,adsb_points.csv
+4:40,Turning,"track 88.2 to 148.5 degrees, 60 degrees to the right within the gap",calculated,track of the last two points,adsb_points.csv
+4:40,Descending,"6,016 ft/min",broadcast,vertical rate in the last point,adsb_points.csv
+0:00; 3:40,Altitude reported by the pilot,"9,000 ft at 2:37:43 p.m.",NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 1"
+1:39,Level by GPS,"about 9,200 ft msl, 150-165 kt over the ground, from about 2:25 p.m.",NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 1"
+1:54,Track changes,"several between about 065 and 095 degrees, 2:30-2:33 p.m., then about 066",NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 1"
+2:47,Cleared direct to VARRE,2:36:23 p.m.; about 92 nm east,NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 1"
+3:03,Track toward VARRE and a rain shower cell,about 088 degrees at 2:37:20 p.m.,NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 1"
+3:13,Hand-off to Mobile approach,2:37:17 p.m.,NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 1"
+3:43,"Climb, then descent, before the turn","about 300 ft/min up, then about 650 ft/min down; within about 100 ft of cruise altitude",NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 2"
+0:12; 3:55,Last transmission,2:37:53 p.m.,NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 2"
+0:16; 8:18,From the last transmission to the last data point,35 s (2:37:53 to 2:38:28 p.m.; the subtraction is ours),NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 2"
+5:05,Right bank through 30 degrees,about 2:38:10 p.m.,NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 2"
+5:11,Right bank through 60 degrees,about 2:38:15 p.m.,NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 2"
+5:19,"Descending through about 8,400 ft","10,000 ft/min at 2:38:19 p.m.",NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 2"
+5:28,"Bank past 90 degrees, nose about 44 degrees down",by 2:38:24 p.m.,NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 2"
+5:35,Track change over the last 18 s of data,about 180 degrees to the right,NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 2"
+5:42,Vertical acceleration in the descent,about -1.8 g to about +4 g,NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 2"
+0:22; 5:58,Last data point,"2:38:28 p.m.: 6,300 ft msl, about 23,000-24,000 ft/min down, about 130 kt, bank about 100 degrees right, about 60 degrees nose down",NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 2"
+6:24,Where the last data point is,about 12 nm south-southwest of Trent Lott airport (PQL),NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 2"
+6:34,Engine in the descent,"about 2,480 to 2,560 rpm; manifold pressure about 22 to 25 inHg",NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 3"
+6:47,Water depth,about 10 ft,NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 3"
+6:57,Most of the wreckage recovered,28 November 2026,NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 3"
+7:07,"Upper wing spar fittings, left","fractured about 3 in from the attach point, jammed about 125 degrees upward; lower fittings intact",NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 3"
+7:14,"Forward spar lugs, left",jammed about 90 degrees upward,NTSB,quoted from the preliminary report,"NTSB CEN27FA053, p. 3"

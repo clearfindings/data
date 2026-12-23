@@ -1,0 +1,19 @@
+in_video,number,value,kind,how_obtained,file
+Open,Approach clearance canceled,04:29:10 UTC,measured,"LiveATC.net, DFW Feeder East (± a few seconds)",
+Open,Distance to the runway in the opening,about 7 nm,calculated,ADS-B position to the 17C threshold,adsb_points.csv
+Route,Cleared for the ILS 17C,04:25:31 UTC,measured,radio,
+Route,Cloud base,"about 1,700 ft above the airport",published,METAR KDFW 03:53 UTC BKN017; 04:53 UTC BKN018,
+Sign,First mention of trouble,"04:27:37 UTC, about 10 nm out",measured,radio + ADS-B,adsb_points.csv
+Chart,Farthest left of the 17C line,"about 2,750 ft at 04:28:48 UTC, 7.6 nm out",calculated,sideways distance to the extended 17C centerline,adsb_points.csv
+Chart,Closer to the 17L line than to its own,about 25 s (04:28:38 to 04:29:03 UTC),calculated,"the two sideways distances compared; the lines are about 5,000 ft apart",adsb_points.csv
+Curve,Track at the cancellation,"199 deg, already turning back; 070 never flown",measured,ADS-B track,adsb_points.csv
+Seen,Runway in sight,"04:29:28 UTC: about 6.5 nm out, about 2,000 ft above the runway, about 1,600 ft left",calculated,radio + ADS-B; altitude corrected by -121 ft for altimeter 29.79,adsb_points.csv
+Line,Back on the 17C line,"04:31:04 UTC, 96 s later, 3.2 nm out",calculated,ADS-B,adsb_points.csv
+Line,Over the start of runway 17C,"04:32:42 UTC, about 4 min after declaring the emergency (about 04:28:37)",calculated,radio + ADS-B,adsb_points.csv
+Ground,Stop,"04:33:50 UTC, about 6,300 ft from the start of the runway, just off its right side",calculated,ADS-B,adsb_points.csv
+Other,The crew asks about the 18R arrival,"04:41:50 UTC, about 12 min after 'break the other aircraft off'",measured,"radio, DFW Tower 126.55",
+Emergency,"The other jet: American 2809 (A320, N665AW) on approach to 18R",about 2.5 nm to the southwest at 04:28:53 to 04:29:20 UTC,calculated,distance between the two ADS-B positions,aal2809_points.csv
+Sign,Sliding left,"about 575 ft (04:27:45) to 1,950 ft (04:28:27) left of the 17C line",calculated,sideways distance to the extended 17C centerline,adsb_points.csv
+Line,Left of the line with the tower,"1,280 to 1,020 ft at 04:30:09 to 04:30:19 UTC, closing in (about 1,200 ft on screen)",calculated,sideways distance to the extended 17C centerline,adsb_points.csv
+Ground,Time stopped on the plates,"3 min at 04:37:11, 5 min at 04:38:58, moving again about 6 min after the stop (between 04:39:24 and 04:40:18 UTC)",calculated,from the stop at 04:33:50 UTC,adsb_points.csv
+Other,American 2809 on the ground on 18R,first ground position 04:32:11 UTC (10:32 PM CST),measured,ADS-B,aal2809_points.csv
