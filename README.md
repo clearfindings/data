@@ -22,6 +22,7 @@ Each folder is one case: the numbers in the video and how each was obtained, the
 | Learjet 60 N722BD: the tail pieces, run backward through the wind — our calculation, two winds (NTSB ERA27MA026, no cause determined) | https://youtu.be/q3Rk0pIGybE | [learjet-n722bd-tail](learjet-n722bd-tail) |
 | American 2763, A321 N900UW: "a single hydraulic system failure", 7700 over New York State, one approach broken off, landing at Boston 33L, 21 Dec 2026 (no official statement found as of 22 Dec) | https://youtu.be/TqPZvt_-0Cs | [aa2763-bos](aa2763-bos) |
 | American 1733, A320 N663AW: "losing our navigation systems" on approach to Dallas–Fort Worth 17C, about 2,750 ft left of its line, landed after a visual approach, 21 Dec 2026 (no official statement found as of 23 Dec) | https://youtu.be/TRJNnePCX2k | [aa1733-dfw](aa1733-dfw) |
+| Took off in 2026, landed in 2025: 42 flights over the International Date Line, 1 Jan 2026 to 31 Dec 2025 local time — everyday flying, not an accident | video link after upload | [new-year-flights-2026](new-year-flights-2026) |
 
 **Found a mistake?** Open an issue or comment under the video. We publish corrections here — see [CORRECTIONS.md](CORRECTIONS.md) — and say them in the next video.
 
