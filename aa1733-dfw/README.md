@@ -1,6 +1,6 @@
 # American 1733 (Airbus A320 N663AW) — crew reports losing navigation on approach to DFW runway 17C, 21 Dec 2026
 
-Numbers behind the Clear Findings video American A320 Loses Navigation, Drifts 2,750 ft Off Course [Real ATC].
+Numbers behind the Clear Findings video [American A320 LOSES NAVIGATION, Drifts 2,750 ft Off Course [Real ATC]](https://youtu.be/TRJNnePCX2k).
 
 | File | What it is |
 | --- | --- |
