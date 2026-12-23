@@ -10,6 +10,7 @@ Numbers behind the Clear Findings Short "These Planes Took Off in 2026 and Lande
 3. Local time from the IANA time zone of each airport. Kept: departure year 2026, arrival year 2025.
 
 ## Where it can be wrong
+- Three cargo flights (UPS74, GTI8364, KAL249) made a stop in Asia: the table joins both legs, and the stop and the second takeoff fall in a data gap. Each was back in the air on 1 January local time before crossing the Pacific, so it still counts. They are marked in the `note` column. (Corrected 23 Dec 2026: the first version did not say this.)
 - "At least 42": four more cargo flights were already airborne in the data, with no takeoff visible. They are not counted. Flights with no receiver near an airport are missing.
 - Takeoff time is the first airborne position, landing time is the last position near or on the ground; each can be off by about a minute or more.
 - There are no receivers over the ocean: gaps of 4 to 8 hours. The route there is schematic in the video.
