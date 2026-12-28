@@ -26,7 +26,7 @@ Each folder is one case: the numbers in the video and how each was obtained, the
 | Took off in 2026, landed in 2025: 42 flights over the International Date Line, 1 Jan 2026 to 31 Dec 2025 local time — everyday flying, not an accident | video link after upload | [new-year-flights-2026](new-year-flights-2026) |
 | Galaxy Airlines 203, Lockheed L-188 Electra, Reno, 21 Jan 1985: speed at impact worked out from the propeller marks in the ground (NTSB AAR-86/01) | https://youtu.be/i9_81KN-hbY | [galaxy-203-reno](galaxy-203-reno) |
 | Delta 2970, A220 N124DU, and a private Cessna Citation near Wichita, Kansas, 27 Dec 2026: height and distance second by second, about 700 ft and 1.45 nautical miles at the closest point (FAA investigating, statement preliminary) | https://youtube.com/shorts/jAUBTk7IoQ4 | [delta-2970-kansas](delta-2970-kansas) |
-| Civilian aircraft over Cuba, 27 and 28 Dec 2026, by half hour: 275 on Sunday, 1 on Monday, 7 AM–3 PM Eastern (seen by volunteers' ADS-B receivers; no military aircraft counted) | video link after upload | [cuba-sky-2026-12-28](cuba-sky-2026-12-28) |
+| Planes with airline callsigns over Cuba, 27 and 28 Dec 2026, by half hour: 274 on Sunday, 1 on Monday, 7 AM–3 PM Eastern (seen by volunteers' ADS-B receivers; private and military aircraft not counted) | video link after upload | [cuba-sky-2026-12-28](cuba-sky-2026-12-28) |
 
 **Found a mistake?** Open an issue or comment under the video. We publish corrections here — see [CORRECTIONS.md](CORRECTIONS.md) — and say them in the next video.
 
