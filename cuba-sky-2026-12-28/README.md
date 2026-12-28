@@ -14,6 +14,6 @@ How many different planes with airline callsigns we tracked over Cuban land in e
 
 The last position file covers 19:30–20:00 UTC (2:30–3:00 PM Eastern) on December 28.
 
-**Corrected on December 28, 2026, 9:30 PM CET**, about 15 minutes after the first version and before the video came out. The first version said "civilian aircraft", but the count covers only planes with airline callsigns, and it did not mention the private aircraft on Monday. The Sunday total was 275; it is 274, because one plane first appeared at exactly 3:00:00 PM, a second that the Monday files do not have.
+**Corrected on December 28, 2026, 9:24 PM CET**, about 11 minutes after the first version and before the video came out. The first version said "civilian aircraft", but the count covers only planes with airline callsigns, and it did not mention the private aircraft on Monday. The Sunday total was 275; it is 274, because one plane first appeared at exactly 3:00:00 PM, a second that the Monday files do not have.
 
 Sources: ADS-B via [adsb.lol](https://www.adsb.lol/), Open Database License (ODbL) 1.0; coastline: Natural Earth, public domain.
