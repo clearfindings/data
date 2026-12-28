@@ -25,6 +25,7 @@ Each folder is one case: the numbers in the video and how each was obtained, the
 | American 1733, A320 N663AW: "losing our navigation systems" on approach to Dallas–Fort Worth 17C, about 2,750 ft left of its line, landed after a visual approach, 21 Dec 2026 (no official statement found as of 23 Dec) | https://youtu.be/TRJNnePCX2k | [aa1733-dfw](aa1733-dfw) |
 | Took off in 2026, landed in 2025: 42 flights over the International Date Line, 1 Jan 2026 to 31 Dec 2025 local time — everyday flying, not an accident | video link after upload | [new-year-flights-2026](new-year-flights-2026) |
 | Galaxy Airlines 203, Lockheed L-188 Electra, Reno, 21 Jan 1985: speed at impact worked out from the propeller marks in the ground (NTSB AAR-86/01) | https://youtu.be/i9_81KN-hbY | [galaxy-203-reno](galaxy-203-reno) |
+| Delta 2970, A220 N124DU, and a private Cessna Citation near Wichita, Kansas, 27 Dec 2026: height and distance second by second, about 700 ft and 1.45 nautical miles at the closest point (FAA investigating, statement preliminary) | https://youtube.com/shorts/jAUBTk7IoQ4 | [delta-2970-kansas](delta-2970-kansas) |
 
 **Found a mistake?** Open an issue or comment under the video. We publish corrections here — see [CORRECTIONS.md](CORRECTIONS.md) — and say them in the next video.
 
