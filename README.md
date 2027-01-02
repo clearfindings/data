@@ -28,6 +28,7 @@ Each folder is one case: the numbers in the video and how each was obtained, the
 | Delta 2970, A220 N124DU, and a private Cessna Citation near Wichita, Kansas, 27 Dec 2026: height and distance second by second, about 700 ft and 1.45 nautical miles at the closest point (FAA investigating, statement preliminary) | https://youtube.com/shorts/jAUBTk7IoQ4 | [delta-2970-kansas](delta-2970-kansas) |
 | Planes with airline callsigns over Cuba, 27 and 28 Dec 2026, by half hour: 274 on Sunday, 1 on Monday, 7 AM–3 PM Eastern (seen by volunteers' ADS-B receivers; private and military aircraft not counted) | [Airlines Left Cuba's Sky. Then One Plane Came.](https://youtube.com/shorts/-YRX-i7iCao) | [cuba-sky-2026-12-28](cuba-sky-2026-12-28) |
 | 18 flights from Miami and Fort Lauderdale around Cuba, 28 Dec 2026, against the same flights on 21 or 27 Dec: median 56 minutes longer, from 24 to 119 (seen by volunteers' ADS-B receivers; every track has gaps) | https://www.youtube.com/watch?v=v_YlSGjba64 | [cuba-detour-2026-12-28](cuba-detour-2026-12-28) |
+| US Airways 1549, A320 N106US, LaGuardia to the Hudson River, 15 Jan 2009: the radio calls used in our video, with height and speed from the flight recorder at each one (NTSB AAR-10/03, FAA recordings) | *(video in preparation)* | [us-airways-1549-radio](us-airways-1549-radio) |
 
 **Found a mistake?** Open an issue or comment under the video. We publish corrections here — see [CORRECTIONS.md](CORRECTIONS.md) — and say them in the next video.
 

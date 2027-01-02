@@ -1,0 +1,83 @@
+local_time,faa_recording,speaker,words,height_above_ground_ft,altitude_above_sea_ft,airspeed_kt
+15:24:54,LaGuardia tower,LaGuardia Tower,"Cactus fifteen forty-nine, runway four, cleared for takeoff.",0,10,
+15:24:57,LaGuardia tower,Flight 1549,"Cactus fifteen forty-nine, cleared for takeoff.",0,10,
+15:25:00,LaGuardia tower,LaGuardia Tower,"Eagle forty-seven eighteen, LaGuardia, runway four, position and hold, traffic will land three one.",0,10,
+15:25:04,LaGuardia tower,Eagle 4718,"Position and hold runway four, Eagle flight forty-seven eighteen.",0,10,
+15:25:06,LaGuardia tower,LaGuardia Tower,"Piedmont forty-two oh three, cleared to land runway three one, wind three six zero at one two, traffic will hold on four.",0,10,
+15:25:10,LaGuardia tower,Piedmont 4203,"Cleared to land three one, Piedmont forty-two zero three.",0,10,
+15:25:45,LaGuardia tower,LaGuardia Tower,"Cactus fifteen forty-nine, contact New York departure, good day.",240,260,173
+15:25:48,LaGuardia tower,Flight 1549,Good day.,380,400,170
+15:25:51,New York departure,Flight 1549,"Cactus fifteen forty-nine, seven hundred, climbing five thousand.",580,590,169
+15:25:59,New York departure,New York Departure,"Cactus fifteen forty-nine, New York departure, radar contact, climb and maintain one five thousand.",1060,1100,167
+15:26:04,New York departure,Flight 1549,"Maintain one five thousand, Cactus fifteen forty-nine.",1310,1380,163
+15:27:02,New York departure,Jetlink 2760,"New York, Jetlink twenty-seven sixty is five thousand, turning right to one five zero.",2550,2760,211
+15:27:06,New York departure,New York Departure,"Jetlink twenty-seven sixty, climb, maintain one zero thousand.",2660,2880,215
+15:27:32,New York departure,New York Departure,"Cactus fifteen forty-nine, turn left heading two seven zero.",3010,3300,185
+15:27:35,New York departure,Flight 1549,"Ah, this is, uh, Cactus fifteen thirty-nine, hit birds,",2950,3250,185
+15:27:38,New York departure,Flight 1549,"we lost thrust in both engines, we’re turning back towards LaGuardia.",2820,3120,187
+15:27:42,New York departure,New York Departure,"Okay, you need to return to LaGuardia? Turn left heading two two zero.",2670,2970,190
+15:27:46,New York departure,Flight 1549,Two two zero.,2450,2780,193
+15:27:49,New York departure,New York Departure,"Tower, stop your departures, we got an emergency returning.",2330,2620,201
+15:27:52,New York departure,LaGuardia Tower,Who is it?,2200,2430,203
+15:27:53,New York departure,New York Departure,"It’s fifteen twenty-nine. He, ah, bird strike. He lost all engines,",2170,2390,205
+15:27:56,New York departure,New York Departure,"he lost the thrust in the engines, he is returning immediately.",2030,2260,206
+15:27:59,New York departure,LaGuardia Tower,Cactus fifteen twenty-nine. Which engines?,1960,2160,208
+15:28:01,New York departure,New York Departure,"He lost thrust in both engines, he said.",1930,2030,209
+15:28:03,New York departure,LaGuardia Tower,Got it.,1830,1960,212
+15:28:05,New York departure,New York Departure,"Cactus fifteen twenty-nine, if we can get it to you, do you want to try to land runway one three?",1780,1880,214
+15:28:10,New York departure,Flight 1549,We’re unable. We may end up in the Hudson.,1640,1750,214
+15:28:16,New York departure,New York Departure,"Jetlink twenty-seven sixty, turn left zero seven zero.",1570,1700,211
+15:28:19,New York departure,Jetlink 2760,"Left turn zero seven zero, Jetlink twenty-seven sixty.",1560,1670,204
+15:28:31,New York departure,New York Departure,"Alright, Cactus fifteen forty-nine, it’s going to be left traffic to runway three one.",1410,1530,204
+15:28:34,New York departure,Flight 1549,Unable.,1340,1490,201
+15:28:36,New York departure,New York Departure,"Okay, what do you need to land?",1270,1460,201
+15:28:45,New York departure,New York Departure,"Cactus fifteen forty-nine, runway four is available if you want to make left traffic to runway four.",1100,1350,196
+15:28:50,New York departure,Flight 1549,I am not sure if we can make any runway.,1170,1310,198
+15:28:52,New York departure,Flight 1549,"Oh, what’s over to our right? Anything in New Jersey? Maybe Teterboro?",1200,1280,198
+15:28:55,New York departure,New York Departure,"Okay, yeah, off to your right side is Teterboro airport.",1220,1260,199
+15:29:01,New York departure,New York Departure,Do you want to try and go to Teterboro?,1220,1260,188
+15:29:03,New York departure,Flight 1549,Yes.,1200,1250,186
+15:29:05,New York departure,New York Departure,"Teterboro, uh, Empire, actually, LaGuardia departure, got an emergency inbound.",1190,1230,185
+15:29:09,New York departure,Teterboro Tower,"Okay, go ahead.",1120,1160,185
+15:29:10,New York departure,New York Departure,"Cactus fifteen twenty-nine, over the George Washington Bridge, wants to go to the airport right now.",1100,1150,187
+15:29:14,New York departure,Teterboro Tower,He wants to go to our airport. Check. Does he need any assistance?,1010,1040,188
+15:29:16,New York departure,New York Departure,"Ah, yes, he, ah, he was a bird strike. Can I get him in for runway one?",950,960,191
+15:29:19,New York departure,Teterboro Tower,"Runway one, that’s good.",860,880,191
+15:29:21,New York departure,New York Departure,"Cactus fifteen twenty-nine, turn right two eight zero, you can land runway one at Teterboro.",840,850,192
+15:29:25,New York departure,Flight 1549,We can’t do it.,770,770,192
+15:29:26,New York departure,New York Departure,"Okay, which runway would you like at Teterboro?",740,750,193
+15:29:28,New York departure,Flight 1549,We’re gonna be in the Hudson.,700,710,191
+15:29:32,New York departure,New York Departure,"I’m sorry, say again, Cactus?",610,610,194
+15:29:41,New York departure,New York Departure,"Jetlink twenty-seven sixty, contact New York, one two six point eight.",390,390,192
+15:29:44,New York departure,Jetlink 2760,"Twenty-six eight, Jetlink twenty-seven sixty.",340,340,191
+15:29:52,New York departure,New York Departure,"Cactus fifteen forty-nine, radar contact is lost.",240,240,191
+15:29:55,New York departure,New York Departure,You also got Newark airport off your two o’clock in about seven miles.,220,220,186
+15:30:06,New York departure,New York Departure,"Eagle forty-seven eighteen, turn left heading two one zero.",280,280,163
+15:30:09,New York departure,Eagle 4718,"Two one zero, forty-seven eighteen.",320,320,156
+15:30:11,New York departure,Eagle 4718,I think he said he was going in the Hudson.,340,340,151
+15:30:14,New York departure,New York Departure,"Cactus fifteen twenty-nine, you still on?",350,350,149
+15:30:22,New York departure,New York Departure,"Cactus fifteen twenty-nine, if you can, you got runway two nine available at Newark.",340,340,135
+15:30:28,New York departure,New York Departure,It’ll be two o’clock and seven miles.,270,270,131
+15:30:31,New York departure,New York Departure,"Eagle flight forty-seven eighteen, climb, maintain one two thousand.",190,190,134
+15:30:34,New York departure,Eagle 4718,"Okay, one two thousand, and, ah, leaving five and two eighty heading.",120,120,129
+15:30:43,helicopter frequency,Helicopter Controller,Roger.,,,
+15:30:45,helicopter frequency,Helicopter N461SA,He’s in the water.,,,
+15:30:48,helicopter frequency,Helicopter Controller,Roger.,,,
+15:30:52,helicopter frequency,Helicopter Controller,"Two tango alpha, ah, I need you to, ah, I’m gonna need you to, ah…",,,
+15:30:56,helicopter frequency,Helicopter Controller,…stay with me if you can so we can keep an eye on where they are.,,,
+15:31:32,helicopter frequency,Helicopter N152TA,"Ah, it appears that they are deploying the rafts right now.",,,
+15:31:37,helicopter frequency,Helicopter Controller,"Two tango alpha, thank you.",,,
+15:32:34,tower telephone,New York Approach,"Yeah, do you have that Cactus in sight?",,,
+15:32:37,tower telephone,LaGuardia Tower,"No, the Cactus is gone. He’s down in the river right now.",,,
+15:32:39,tower telephone,New York Approach,He actually went down?,,,
+15:32:40,tower telephone,LaGuardia Tower,"He went down in the Hudson River, abeam the Intrepid.",,,
+15:32:42,tower telephone,LaGuardia Tower,…he’s sending out the rescue.,,,
+15:34:16,helicopter frequency,Helicopter Controller,"Let me know if you can still see the, ah, the aircraft. Is it still floating?",,,
+15:34:20,helicopter frequency,Helicopter N461SA,"The airplane is still floating, and it looks like there’s a, ah, the Circle Line approaching it right now.",,,
+15:55:48,tower telephone,Port Authority Police,"We got survivors, we got survivors. Alright, they’re picking ’em up.",,,
+15:55:52,tower telephone,LaGuardia Tower,"Okay, very good.",,,
+15:55:55,tower telephone,Port Authority Police,There are numerous survivors.,,,
+15:55:56,tower telephone,LaGuardia Tower,Thank you very much.,,,
+15:55:57,tower telephone,Port Authority Police,The plane’s still afloat.,,,
+15:55:58,tower telephone,LaGuardia Tower,Thank you so much.,,,
+15:56:00,tower telephone,Port Authority Police,You’re welcome. Bye.,,,
